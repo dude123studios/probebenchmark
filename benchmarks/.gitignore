@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+
+# Results
+results/
+*.csv
+*.json
+!**/manifest.json
+
+# Data
+benchmark_data/
+*.pth
+*.pt
+
+benchmarks/*.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+
+
+
+
+
+
+
+
+

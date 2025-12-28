@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "confidence"
+version = "0.1.0"
+dependencies = [
+    "openai>=1.0.0",  # For rephrasing in hard benchmark variants
+]
+
+[project.scripts]
+confidence = "confidence.cli.main:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
